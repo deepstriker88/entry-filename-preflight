@@ -1,0 +1,36 @@
+{
+  "name": "entry-filename-preflight",
+  "version": "0.1.0",
+  "description": "Find duplicate entry bundle filenames in static configuration JSON",
+  "license": "MIT",
+  "bin": {
+    "entry-filename-preflight": "src/cli.mjs"
+  },
+  "files": [
+    "src/cli.mjs",
+    "SECURITY.md",
+    "CHANGELOG.md",
+    "src/core.mjs"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "funding": {
+    "type": "individual",
+    "url": "https://buymeacoffee.com/eztoolgo"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepstriker88/entry-filename-preflight.git"
+  },
+  "bugs": {
+    "url": "https://github.com/deepstriker88/entry-filename-preflight/issues"
+  },
+  "homepage": "https://github.com/deepstriker88/entry-filename-preflight#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}

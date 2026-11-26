@@ -1,0 +1,1 @@
+{"collisions":[{"filename":"A.js","entries":["A","a"]}]}

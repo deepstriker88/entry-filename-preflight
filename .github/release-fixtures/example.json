@@ -1,0 +1,9 @@
+{
+  "entry": {
+    "A": "a.js",
+    "a": "b.js"
+  },
+  "output": {
+    "filename": "[name].js"
+  }
+}
